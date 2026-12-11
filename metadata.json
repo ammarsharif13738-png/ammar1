@@ -1,0 +1,6 @@
+{
+  "name": "MailLedger",
+  "description": "Manage primary, dual alternative, and recovery email records synced directly with Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
